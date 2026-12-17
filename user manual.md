@@ -1,5 +1,7 @@
 # Manual de usuario — LoraSenderAysafi
 
+> 🇬🇧 English version: [user manual.en.md](user%20manual.en.md)
+
 Guía para técnicos de campo: instalación, configuración inicial y administración diaria del equipo (control de portón vehicular y puerta peatonal).
 
 ## 1. Contenido del equipo

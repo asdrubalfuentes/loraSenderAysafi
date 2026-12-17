@@ -1,4 +1,25 @@
-# LoraSenderAysafi
+<div align="center">
+
+# loraSenderAysafi
+
+**Control de acceso vehicular y peatonal con RFID/NFC, LoRa y MQTT para condominios, con portal de administración y OTA.**
+
+![ESP32](https://img.shields.io/badge/ESP32-TTGO%20LoRa32-E7352C?logo=espressif&logoColor=white) [![PlatformIO](https://img.shields.io/badge/PlatformIO-Arduino-F5822A?logo=platformio&logoColor=white)](https://platformio.org) ![LoRa](https://img.shields.io/badge/LoRa-915%20MHz-1C9C8C) ![RFID](https://img.shields.io/badge/RFID-NFC-795548) ![MQTT](https://img.shields.io/badge/MQTT-TLS-660066?logo=mqtt&logoColor=white) [![Release](https://img.shields.io/github/v/release/asdrubalfuentes/loraSenderAysafi?label=release)](https://github.com/asdrubalfuentes/loraSenderAysafi/releases/latest)
+
+🇪🇸 **Español** · [🇬🇧 English](README.en.md)
+
+</div>
+
+## ✨ Lo más destacado
+
+- **Desarrollado para un condominio real:** lee tags RFID/NFC, acciona portón y puerta peatonal y retransmite comandos por LoRa a un receptor remoto.
+- **Administración en caliente:** portal cautivo para altas y bajas de tags, registro de accesos en CSV y configuración persistente en NVS.
+- **Pipeline de publicación seguro:** solo tags sobre `main`, comparación semver y verificación SHA-256 antes de flashear.
+- **Telemetría y mando remoto** por MQTT, y hoja de ruta para convertirlo en un producto multi-condominio.
+
+---
+
+## 📘 Documentación técnica
 
 Firmware ESP32 (TTGO/Heltec LoRa32, variante **Sender**) para control de acceso vehicular/peatonal en el condominio Monjitas: lee tags RFID/NFC por un lector serie, activa relés de portón/puerta, retransmite comandos por LoRa a un receptor remoto, publica telemetría por MQTT y se autoactualiza (OTA) vía GitHub Releases.
 
@@ -186,3 +207,17 @@ Ideas ordenadas de mayor a menor prioridad para evolucionar esto de "firmware pu
 8. **Modo failover sin nube**: si se cae WiFi/Internet, la lista blanca local en SD/NVS debe seguir funcionando (ya es así), pero además encolar localmente los eventos para sincronizarlos cuando vuelva la conectividad.
 9. **Gestión de flota**: dashboard que muestre, por condominio, qué nodos están en qué versión de firmware, permitiendo publicar releases progresivos (canary) antes de un rollout completo, en vez de "todos actualizan igual apenas hay `latest`".
 10. **Pruebas automatizadas** (`test/`): al menos pruebas unitarias del parser de `tags.txt`, la comparación semver y la verificación de checksum, para no regresar bugs de seguridad al tocar el OTA.
+
+---
+
+## 👤 Autor
+
+**Asdrúbal José Fuentes** — fundador de **[AYSAFI · Ingeniería y Tecnología](https://aysafi.com)**, Coquimbo, Chile.
+
+Ingeniería de punta a punta: diseño electrónico, firmware embebido, comunicaciones industriales (Modbus, LoRa, MQTT) y software web para automatización, telemetría e IoT. Tecnología desarrollada desde regiones, con foco en soluciones eficientes y sustentables.
+
+📧 [asdrubal@aysafi.com](mailto:asdrubal@aysafi.com) · 🌐 [aysafi.com](https://aysafi.com) · 🗂️ [Más proyectos](https://github.com/asdrubalfuentes)
+
+> ¿Necesitas algo parecido para tu planta, condominio o proyecto? Escríbeme.
+
+<p align="center"><a href="https://aysafi.com"><img src="https://raw.githubusercontent.com/asdrubalfuentes/miHMI/main/assets/logos/src/LOGO%20AYSAFI%20-%20Horizontal.svg" alt="AYSAFI · Ingeniería y Tecnología" width="220"></a></p>
